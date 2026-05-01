@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Dear Sister ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader" role="status" aria-label="Loading your surprise...">
+    <div class="preloader-inner">
+      <div class="preloader-heart">❤️</div>
+      <div class="preloader-text">Preparing something beautiful for you…</div>
+      <div class="preloader-dots"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+
+  <!-- AUDIO -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <!-- MUSIC CONTROL -->
+  <button id="musicToggle" class="music-btn" aria-label="Toggle music" title="Toggle music">
+    <span class="music-icon">♪</span>
+  </button>
+
+  <!-- CANVAS: Fireworks -->
+  <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+  <!-- CANVAS: Confetti -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- FLOATING PARTICLES (hearts + sparkles) -->
+  <div id="floatingParticles" aria-hidden="true"></div>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="hero" class="hero-section" aria-label="Birthday greeting">
+    <div class="hero-bg-gradient"></div>
+    <div class="parallax-layer" id="parallaxBg" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge fade-in-up delay-1">✦ A Special Day ✦</div>
+      <h1 class="hero-title fade-in-up delay-2">
+        Happy Birthday,<br />
+        <em>Dear Sister</em> <span class="heart-pulse">❤️</span>
+      </h1>
+      <p class="hero-sub fade-in-up delay-3">
+        Today the universe pauses to celebrate the most beautiful soul I know.<br />
+        You are my forever person — my laughter, my strength, my home.
+      </p>
+      <button id="surpriseBtn" class="surprise-btn fade-in-up delay-4" aria-label="Open your birthday surprise">
+        <span class="btn-glow"></span>
+        <span class="btn-text">Click for Your Surprise 🎁</span>
+        <span class="btn-shimmer"></span>
+      </button>
+      <p class="hero-scroll-hint fade-in-up delay-5" aria-hidden="true">↓ Scroll to explore</p>
+    </div>
+
+    <!-- Glowing orbs -->
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+    <div class="orb orb-3" aria-hidden="true"></div>
+  </section>
+
+  <!-- ===================== SURPRISE OVERLAY ===================== -->
+  <div id="surpriseOverlay" class="surprise-overlay" role="dialog" aria-label="Birthday surprise" aria-hidden="true">
+    <div class="wish-card" id="wishCard">
+      <div class="wish-card-glow"></div>
+      <div class="wish-emoji">🎂</div>
+      <h2 class="wish-title">To the One Who Makes Every Day Brighter</h2>
+      <p class="wish-body">
+        Wishing you a birthday as radiant and wonderful as you are.<br />
+        May this year bring you all the joy, love, and magic you deserve —<br />
+        because you, dear sister, are truly one of a kind. 🌸
+      </p>
+      <div class="wish-divider">— with all my love ❤️ —</div>
+      <button id="closeOverlay" class="close-wish-btn" aria-label="Close and continue">Continue ↓</button>
+    </div>
+  </div>
+
+  <!-- ===================== PHOTO MEMORIES ===================== -->
+  <section id="memories" class="memories-section" aria-label="Photo memories">
+    <div class="section-intro">
+      <h2 class="section-title">Our Beautiful Memories</h2>
+      <p class="section-sub">Moments frozen in time — each one a treasure 📸</p>
+    </div>
+
+    <div id="photosContainer" class="photos-container" aria-label="Floating memory photos">
+      <!-- Photos injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===================== QUOTE SECTION ===================== -->
+  <section id="quoteSection" class="quote-section" aria-label="Birthday quote">
+    <div class="quote-inner">
+      <div class="quote-mark left" aria-hidden="true">"</div>
+      <blockquote class="quote-text">
+        A sister is a little bit of childhood that can never be lost —
+        she is sunshine mixed with a little hurricane, and the most beautiful kind of love.
+      </blockquote>
+      <div class="quote-mark right" aria-hidden="true">"</div>
+      <p class="quote-author">— Written with love, just for you</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer" class="footer-section" aria-label="Closing message">
+    <div class="footer-hearts" aria-hidden="true">❤️ 💕 ❤️</div>
+    <p class="footer-title">Thank you, Akka ❤️</p>
+    <p class="footer-body">
+      For every hug, every laugh, every time you believed in me.<br />
+      Today and always — I celebrate YOU.
+    </p>
+    <div class="footer-glow" aria-hidden="true"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
